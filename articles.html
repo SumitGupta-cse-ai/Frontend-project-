@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Articles on frontend development, semantic HTML, CSS architecture, and accessibility from TechVista." />
+  <title>Articles | TechVista</title>
+  <link rel="stylesheet" href="css/master.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header__container">
+      <div class="header__logo">
+        <a href="index.html" class="logo__link" aria-label="TechVista Home">
+          <span class="logo__icon" aria-hidden="true">&#9670;</span>
+          <span class="logo__text">TechVista</span>
+        </a>
+      </div>
+      <nav class="header__nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+          <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="articles.html" class="nav__link nav__link--active" aria-current="page">Articles</a></li>
+          <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero" aria-labelledby="articles-page-heading">
+      <div class="section__container">
+        <p class="hero__eyebrow">Knowledge base</p>
+        <h1 class="hero__heading" id="articles-page-heading">All Articles</h1>
+        <p class="hero__subtext">Frontend fundamentals, CSS architecture, and accessibility engineering — written for engineers, not beginners.</p>
+      </div>
+    </section>
+
+    <section class="articles" aria-labelledby="all-articles-heading">
+      <div class="section__container">
+        <h2 class="section__heading visually-hidden" id="all-articles-heading">Article listing</h2>
+        <div class="articles__grid">
+
+          <article class="card">
+            <div class="card__image-wrap">
+              <picture>
+                <source srcset="assets/images/article-1.avif" type="image/avif" />
+                <source srcset="assets/images/article-1.webp" type="image/webp" />
+                <img src="assets/images/article-1.jpg" alt="Blueprint of semantic HTML tag structure" width="400" height="250" class="card__image" />
+              </picture>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">HTML</span>
+              <h3 class="card__heading">Why Semantic HTML Is an Engineering Decision</h3>
+              <p class="card__text">Divs have no meaning. Learn why choosing the right element isn't about style — it's about machine readability, SEO, and accessibility.</p>
+              <a href="#" class="card__link" aria-label="Read: Why Semantic HTML Is an Engineering Decision">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image-wrap">
+              <picture>
+                <source srcset="assets/images/article-2.avif" type="image/avif" />
+                <source srcset="assets/images/article-2.webp" type="image/webp" />
+                <img src="assets/images/article-2.jpg" alt="CSS Grid and Flexbox layout diagram comparison" width="400" height="250" class="card__image" />
+              </picture>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">CSS</span>
+              <h3 class="card__heading">Grid vs Flexbox: Use the Right Tool</h3>
+              <p class="card__text">CSS Grid handles macro page structure. Flexbox handles component-level alignment. Using both correctly is what separates engineers from copy-pasters.</p>
+              <a href="#" class="card__link" aria-label="Read: Grid vs Flexbox: Use the Right Tool">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image-wrap">
+              <picture>
+                <source srcset="assets/images/article-3.avif" type="image/avif" />
+                <source srcset="assets/images/article-3.webp" type="image/webp" />
+                <img src="assets/images/article-3.jpg" alt="Lighthouse accessibility audit score dashboard" width="400" height="250" class="card__image" />
+              </picture>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">A11Y</span>
+              <h3 class="card__heading">Accessibility Is Not Optional</h3>
+              <p class="card__text">Alt text, contrast ratios, ARIA labels — accessibility standards are the baseline for production-quality code, not an afterthought.</p>
+              <a href="#" class="card__link" aria-label="Read: Accessibility Is Not Optional">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image-wrap">
+              <picture>
+                <source srcset="assets/images/article-4.avif" type="image/avif" />
+                <source srcset="assets/images/article-4.webp" type="image/webp" />
+                <img src="assets/images/article-4.jpg" alt="BEM class naming methodology diagram" width="400" height="250" class="card__image" />
+              </picture>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">CSS</span>
+              <h3 class="card__heading">BEM: The DRY Principle in Practice</h3>
+              <p class="card__text">Block, Element, Modifier. A component defined once, used everywhere. Stop duplicating styles and start engineering a maintainable design system.</p>
+              <a href="#" class="card__link" aria-label="Read: BEM: The DRY Principle in Practice">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image-wrap">
+              <picture>
+                <source srcset="assets/images/article-5.avif" type="image/avif" />
+                <source srcset="assets/images/article-5.webp" type="image/webp" />
+                <img src="assets/images/article-5.jpg" alt="Information architecture sitemap tree diagram" width="400" height="250" class="card__image" />
+              </picture>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">HTML</span>
+              <h3 class="card__heading">Information Architecture Before Code</h3>
+              <p class="card__text">Structure before style. Before writing a single tag, your IA must be defined. A logical sitemap prevents chaos and ensures findability at every level.</p>
+              <a href="#" class="card__link" aria-label="Read: Information Architecture Before Code">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image-wrap">
+              <picture>
+                <source srcset="assets/images/article-6.avif" type="image/avif" />
+                <source srcset="assets/images/article-6.webp" type="image/webp" />
+                <img src="assets/images/article-6.jpg" alt="AVIF and WebP image format comparison chart" width="400" height="250" class="card__image" />
+              </picture>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">A11Y</span>
+              <h3 class="card__heading">Assets as Data: AVIF, WebP & CLS</h3>
+              <p class="card__text">Always set explicit width and height on images. The browser must reserve space before data arrives — otherwise you get Cumulative Layout Shift and a failed audit.</p>
+              <a href="#" class="card__link" aria-label="Read: Assets as Data: AVIF, WebP & CLS">Read More &rarr;</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <span class="logo__icon" aria-hidden="true">&#9670;</span>
+        <span class="logo__text">TechVista</span>
+        <p class="footer__tagline">Code with clarity. Ship with confidence.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <ul class="footer__nav-list">
+          <li><a href="index.html" class="footer__link">Home</a></li>
+          <li><a href="about.html" class="footer__link">About</a></li>
+          <li><a href="articles.html" class="footer__link">Articles</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copy">&copy; 2026 TechVista. Built with semantic HTML &amp; CSS only.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

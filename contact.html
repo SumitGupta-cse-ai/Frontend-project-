@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact TechVista — get in touch with questions, suggestions, or collaboration requests." />
+  <title>Contact | TechVista</title>
+  <link rel="stylesheet" href="css/master.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header__container">
+      <div class="header__logo">
+        <a href="index.html" class="logo__link" aria-label="TechVista Home">
+          <span class="logo__icon" aria-hidden="true">&#9670;</span>
+          <span class="logo__text">TechVista</span>
+        </a>
+      </div>
+      <nav class="header__nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+          <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="articles.html" class="nav__link">Articles</a></li>
+          <li class="nav__item"><a href="contact.html" class="nav__link nav__link--active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero" aria-labelledby="contact-heading">
+      <div class="section__container">
+        <p class="hero__eyebrow">Get in touch</p>
+        <h1 class="hero__heading" id="contact-heading">Contact Us</h1>
+        <p class="hero__subtext">Questions, collaboration, or feedback — we read everything.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" aria-labelledby="form-heading">
+      <div class="section__container contact-section__layout">
+
+        <div class="contact-form-wrap">
+          <h2 class="section__heading" id="form-heading">Send a Message</h2>
+
+          <!-- Accessible form: all inputs have associated labels -->
+          <form class="contact-form" action="#" method="post" novalidate>
+
+            <div class="form__group">
+              <label class="form__label" for="name">Full Name <span class="form__required" aria-hidden="true">*</span></label>
+              <input
+                class="form__input"
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+                aria-required="true"
+                placeholder="Jane Smith"
+              />
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="email">Email Address <span class="form__required" aria-hidden="true">*</span></label>
+              <input
+                class="form__input"
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                aria-required="true"
+                placeholder="jane@example.com"
+              />
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="subject">Subject</label>
+              <input
+                class="form__input"
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Project inquiry, feedback, etc."
+              />
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="message">Message <span class="form__required" aria-hidden="true">*</span></label>
+              <textarea
+                class="form__textarea"
+                id="message"
+                name="message"
+                rows="6"
+                required
+                aria-required="true"
+                placeholder="Write your message here..."
+              ></textarea>
+            </div>
+
+            <button class="btn btn--primary" type="submit">Send Message</button>
+
+          </form>
+        </div>
+
+        <aside class="contact-info" aria-label="Contact information">
+          <h3 class="sidebar__heading">Other Ways to Reach Us</h3>
+          <ul class="contact-info__list">
+            <li class="contact-info__item">
+              <span class="contact-info__label">Email</span>
+              <a href="mailto:hello@techvista.dev" class="contact-info__value">hello@techvista.dev</a>
+            </li>
+            <li class="contact-info__item">
+              <span class="contact-info__label">GitHub</span>
+              <a href="https://github.com" class="contact-info__value" target="_blank" rel="noopener noreferrer">github.com/techvista</a>
+            </li>
+            <li class="contact-info__item">
+              <span class="contact-info__label">Response Time</span>
+              <span class="contact-info__value">Within 48 hours</span>
+            </li>
+          </ul>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <span class="logo__icon" aria-hidden="true">&#9670;</span>
+        <span class="logo__text">TechVista</span>
+        <p class="footer__tagline">Code with clarity. Ship with confidence.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <ul class="footer__nav-list">
+          <li><a href="index.html" class="footer__link">Home</a></li>
+          <li><a href="about.html" class="footer__link">About</a></li>
+          <li><a href="articles.html" class="footer__link">Articles</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copy">&copy; 2026 TechVista. Built with semantic HTML &amp; CSS only.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
